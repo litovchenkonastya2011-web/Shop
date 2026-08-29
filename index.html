@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CRUX — Streetwear</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">CRUX</div>
+
+    <nav class="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#collections">Бестселери</a>
+        <a href="#accessories">Аксесуари</a>
+        <a href="#about">Маніфест</a>
+    </nav>
+
+    <div class="header-right">
+        <span>UA / ₴</span>
+        <button class="cart-btn" onclick="openCart()">
+            КОШИК <span id="cart-count">0</span>
+        </button>
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+</header>
+
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <div class="small-label">КОЛЕКЦІЯ БЕЗ СТАТІВ</div>
+
+            <h1>
+                СТИЛЬ,<br>
+                ЩО НЕ МАЄ<br>
+                СТАТІ.
+            </h1>
+
+            <p>
+                Ми ламаємо стереотипи. Одяг CRUX створений
+                для кожного, хто хоче виражати себе.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#catalog" class="btn">ДИВИТИСЯ ДРОП</a>
+                <a href="#collections" class="btn btn-outline">ЛУКБУК ↗</a>
+            </div>
+        </div>
+
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=80"
+                alt="Streetwear"
+            >
+
+            <div class="image-label">
+                <strong>LOOK 01 / CRUX</strong>
+                <span>ПАРКА "NEON SHIFT"</span>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- MARQUEE -->
+    <div class="marquee">
+        <div>
+            CRUX STREETWEAR • RAW GENERATION • СТИЛЬ БЕЗ СТАТІ •
+            CRUX UNDERGROUND • CRUX STREETWEAR • RAW GENERATION •
+        </div>
+    </div>
+
+
+    <!-- CATEGORIES -->
+    <section class="section" id="catalog">
+
+        <div class="section-heading">
+            <div>
+                <span class="small-label">ГОЛОВНІ КАТЕГОРІЇ</span>
+                <h2>ОБРАНІ НАПРЯМКИ</h2>
+            </div>
+
+            <p>
+                Кожна річ створена для тих,
+                хто не боїться виділятися.
+            </p>
+        </div>
+
+
+        <div class="category-grid">
+
+            <article class="category-card">
+                <img
+                    src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=800&q=80"
+                    alt="Принти"
+                >
+
+                <div class="card-content">
+                    <span>NEW DROP</span>
+                    <h3>АНІМАЛІСТИЧНІ ПРИНТИ</h3>
+                    <p>Для тих, хто любить бути помітним.</p>
+                    <a href="#">ДИВИТИСЯ →</a>
+                </div>
+            </article>
+
+
+            <article class="category-card">
+                <img
+                    src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80"
+                    alt="Графіка"
+                >
+
+                <div class="card-content">
+                    <span>BESTSELLER</span>
+                    <h3>АБСТРАКТНА ГРАФІКА</h3>
+                    <p>Графіка, яка говорить замість тебе.</p>
+                    <a href="#">ДИВИТИСЯ →</a>
+                </div>
+            </article>
+
+
+            <article class="category-card">
+                <img
+                    src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80"
+                    alt="Футболки"
+                >
+
+                <div class="card-content">
+                    <span>CRUX CORE</span>
+                    <h3>ГРАФІЧНІ ФУТБОЛКИ</h3>
+                    <p>Базові речі з характером.</p>
+                    <a href="#">ДИВИТИСЯ →</a>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- MANIFEST -->
+    <section class="manifest" id="about">
+
+        <div class="manifest-text">
+            <span class="small-label">МАНІФЕСТ CRUX</span>
+
+            <h2>
+                МИ НЕ ДІЛИМО<br>
+                ОДЯГ НА СТАТІ,<br>
+                БО СТИЛЬ — ЦЕ<br>
+                ВІЛЬНИЙ РОЗУМ.
+            </h2>
+
+            <p>
+                Ми створюємо одяг, що виходить за межі звичних
+                правил. Вільний крій, якісні матеріали та
+                сміливі деталі — усе для того, щоб кожен міг
+                носити те, що йому подобається.
+            </p>
+        </div>
+
+        <div class="manifest-note">
+            <strong>БЕЗПЕЧНИЙ ПРОСТІР</strong>
+            <p>
+                Кожна людина має право бути собою.
+                Одяг не визначає тебе.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- PRINT ENERGY -->
+    <section class="section print-section">
+
+        <div class="section-heading">
+            <div>
+                <span class="small-label">ЛУКБУК 2024</span>
+                <h2>ЕНЕРГІЯ ПРИНТІВ</h2>
+            </div>
+
+            <button class="btn btn-outline">
+                ВЕСЬ ЛУКБУК ↗
+            </button>
+        </div>
+
+
+        <div class="print-grid">
+
+            <div class="big-print">
+                <img
+                    src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=80"
+                    alt="Fashion"
+                >
+
+                <div class="print-label">
+                    <strong>КОЛЕКЦІЯ "GRAPHENE"</strong>
+                    <span>LIMITED EDITION</span>
+                </div>
+            </div>
+
+
+            <div class="print-side">
+
+                <img
+                    src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80"
+                    alt="Fashion"
+                >
+
+                <div class="print-description">
+                    <h3>СВІТЛО ІЗ ОСОБЛИВИМ СЕНСОМ</h3>
+                    <p>
+                        Висококласний фактурний друк,
+                        стійкий до будь-яких пригод.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEW PRODUCTS -->
+    <section class="section" id="collections">
+
+        <div class="divider-title">
+            <span>ГАРЯЧІ НАДХОДЖЕННЯ</span>
+        </div>
+
+        <div class="section-heading">
+            <div>
+                <span class="small-label">ГАРЯЧИЙ РЕЛІЗ</span>
+                <h2>НОВІ НАДХОДЖЕННЯ</h2>
+            </div>
+        </div>
+
+
+        <div class="products">
+
+            <article class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=700&q=80"
+                    alt="Худі"
+                >
+
+                <span>NEW DROP</span>
+
+                <h3>Худі "Crux Overload"</h3>
+
+                <strong>2 800 ₴</strong>
+
+                <button onclick="addToCart('Худі Crux Overload', 2800)">
+                    ДОДАТИ В КОШИК
+                </button>
+
+            </article>
+
+
+            <article class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1552902865-b72c031ac5ea?auto=format&fit=crop&w=700&q=80"
+                    alt="Штани"
+                >
+
+                <span>NEW DROP</span>
+
+                <h3>Плямисті Штани-Карго</h3>
+
+                <strong>3 100 ₴</strong>
+
+                <button onclick="addToCart('Штани-Карго', 3100)">
+                    ДОДАТИ В КОШИК
+                </button>
+
+            </article>
+
+
+            <article class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80"
+                    alt="Футболка"
+                >
+
+                <span>POPULAR</span>
+
+                <h3>Футболка "Neon Crucifix"</h3>
+
+                <strong>1 600 ₴</strong>
+
+                <button onclick="addToCart('Футболка Neon Crucifix', 1600)">
+                    ДОДАТИ В КОШИК
+                </button>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- SIZES -->
+    <section class="sizes">
+
+        <div>
+            <h2>ОДИН КРІЙ — ДЛЯ КОЖНОГО ТІЛА</h2>
+
+            <p>
+                Ми створюємо універсальні речі,
+                які комфортно сидять на різних типах фігури.
+            </p>
+        </div>
+
+        <strong>XS - 4XL</strong>
+
+    </section>
+
+
+    <!-- ACCESSORIES -->
+    <section class="section" id="accessories">
+
+        <div class="section-heading">
+            <div>
+                <span class="small-label">ДЕТАЛІ КАЖУТЬ БІЛЬШЕ</span>
+                <h2>МЕТАЛЕВІ АКСЕСУАРИ</h2>
+            </div>
+
+            <p>
+                Завершуй образ деталями, які підкреслюють
+                твій характер.
+            </p>
+        </div>
+
+
+        <div class="products accessories">
+
+            <article class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80"
+                    alt="Браслет"
+                >
+
+                <h3>Пояс "Crux Hardware"</h3>
+
+                <strong>1 350 ₴</strong>
+
+                <button onclick="addToCart('Пояс Crux Hardware', 1350)">
+                    ЗАМОВИТИ
+                </button>
+
+            </article>
+
+
+            <article class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=80"
+                    alt="Чокер"
+                >
+
+                <h3>Чокер "Sect Link"</h3>
+
+                <strong>850 ₴</strong>
+
+                <button onclick="addToCart('Чокер Sect Link', 850)">
+                    ЗАМОВИТИ
+                </button>
+
+            </article>
+
+
+            <article class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=80"
+                    alt="Браслет"
+                >
+
+                <h3>Браслет "Neon Stitch"</h3>
+
+                <strong>650 ₴</strong>
+
+                <button onclick="addToCart('Браслет Neon Stitch', 650)">
+                    ЗАМОВИТИ
+                </button>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CLUB -->
+    <section class="club">
+
+        <div class="corner"></div>
+
+        <span class="small-label">CRUX COMMUNITY</span>
+
+        <h2>ПРИЄДНУЙСЯ ДО КЛУБУ</h2>
+
+        <p>
+            Отримуй спеціальні пропозиції, ексклюзивні дропи
+            та ранній доступ до нових колекцій.
+        </p>
+
+        <form id="subscribe-form">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Введіть ваш email..."
+                required
+            >
+
+            <button type="submit">
+                ПІДПИСАТИСЯ
+            </button>
+
+        </form>
+
+        <p id="subscribe-message"></p>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <h2>CRUX</h2>
+
+            <p>
+                Сучасний концепт-одяг,
+                створений для тих,
+                хто не боїться бути собою.
+            </p>
+        </div>
+
+
+        <div class="footer-column">
+            <h4>КОЛЕКЦІЇ</h4>
+            <a href="#catalog">Нові луки</a>
+            <a href="#collections">Актуальні дропи</a>
+            <a href="#catalog">Футболки</a>
+            <a href="#accessories">Аксесуари</a>
+        </div>
+
+
+        <div class="footer-column">
+            <h4>КЛІЄНТАМ</h4>
+            <a href="#">Доставка і оплата</a>
+            <a href="#">Повернення</a>
+            <a href="#">Таблиця розмірів</a>
+            <a href="#">Контакти</a>
+        </div>
+
+
+        <div class="footer-column">
+            <h4>КОНТАКТИ</h4>
+            <a href="#">crux.ua</a>
+            <a href="#">Kyiv, Ukraine</a>
+            <a href="#">+380 44 123 45 67</a>
+        </div>
+
+    </div>
+
+
+    <div class="footer-logo">CRUX</div>
+
+    <div class="copyright">
+        © 2024 CRUX CLOTHING. ВСІ ПРАВА ЗАХИЩЕНІ.
+    </div>
+
+</footer>
+
+
+<!-- CART -->
+<div class="cart-modal" id="cart-modal">
+
+    <div class="cart">
+
+        <button class="close-cart" onclick="closeCart()">×</button>
+
+        <h2>КОШИК</h2>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-total">
+            Разом: <strong><span id="cart-total">0</span> ₴</strong>
+        </div>
+
+        <button class="checkout">
+            ОФОРМИТИ ЗАМОВЛЕННЯ
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
